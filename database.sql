@@ -316,3 +316,4 @@ INSERT INTO `notifications` (`user_id`, `title`, `content`, `is_read`) VALUES
 (5, 'Chúc mừng trúng tuyển phỏng vấn!', 'FPT Software Quy Nhơn đã phê duyệt hồ sơ và tiếp nhận bạn vào vị trí Thực tập sinh Lập trình Web.', 0),
 (5, 'GVHD đã nhận xét nhật ký Tuần 1', 'ThS. Đinh Thị Mỹ Cảnh vừa duyệt nhật ký Tuần 1: "Sinh viên thực hiện tốt, tiếp tục phát huy!"', 1);
 
+
