@@ -1,0 +1,54 @@
+================================================================================
+HƯỚNG DẪN KHỞI CHẠY VÀ SỬ DỤNG HỆ THỐNG
+ĐỀ TÀI: HỆ THỐNG QUẢN LÝ THỰC TẬP VÀ KẾT NỐI DOANH NGHIỆP
+KHOA CÔNG NGHỆ THÔNG TIN - TRƯỜNG ĐẠI HỌC QUY NHƠN
+NHÓM THỰC HIỆN: NHÓM 1 (GVHD: ThS. Đinh Thị Mỹ Cảnh)
+================================================================================
+
+1. BẬT XAMPP:
+   - Mở ứng dụng "XAMPP Control Panel" trên máy tính của bạn.
+   - Nhấn nút "Start" ở cả 2 dòng: Apache và MySQL (cho đến khi hiện chữ màu xanh).
+
+2. NHẬP CƠ SỞ DỮ LIỆU (DATABASE):
+   - Mở trình duyệt web (Chrome, Edge, Cốc Cốc...) và gõ vào thanh địa chỉ:
+     http://localhost/phpmyadmin
+   - Tạo mới một Database có tên: quanlythuctap_db
+     (Chọn bảng mã: utf8mb4_unicode_ci rồi bấm "Tạo / Create").
+   - Nhấp vào cơ sở dữ liệu "quanlythuctap_db" vừa tạo ở cột bên trái.
+   - Chọn tab "Nhập" (Import) ở menu trên cùng.
+   - Bấm nút "Chọn tệp" (Choose file) và trỏ tới file:
+     C:\xampp\htdocs\quanly_thuctap\database.sql
+   - Kéo xuống dưới cùng và nhấn nút "Nhập" (Import).
+
+3. TRUY CẬP TRANG WEB:
+   - Mở tab trình duyệt mới và truy cập đường dẫn:
+     http://localhost/quanly_thuctap/
+
+================================================================================
+DANH SÁCH TÀI KHOẢN MẪU ĐỂ BÁO CÁO & THUYẾT TRÌNH
+(Tất cả tài khoản đều có mật khẩu mặc định là: 123456)
+================================================================================
+
+1. Tài khoản SINH VIÊN (Nhóm trưởng Huỳnh Kiến Quốc - K47 CNTT):
+   - Email: quoc.hk@student.qnu.edu.vn
+   - Mật khẩu: 123456
+   - Chức năng: Tìm việc, nộp CV, theo dõi trạng thái, xem lịch phỏng vấn, nộp nhật ký tuần, đăng ký nơi thực tập.
+
+2. Tài khoản DOANH NGHIỆP (FPT Software Quy Nhơn):
+   - Email: tuyendung@fpt.com
+   - Mật khẩu: 123456
+   - Chức năng: Đăng tin tuyển dụng thực tập, lọc danh sách ứng viên, xem CV, hẹn lịch phỏng vấn, chấp nhận/từ chối sinh viên.
+
+3. Tài khoản GIẢNG VIÊN HƯỚNG DẪN (ThS. Đinh Thị Mỹ Cảnh):
+   - Email: gv_canh@qnu.edu.vn
+   - Mật khẩu: 123456
+   - Chức năng: Xem danh sách sinh viên phụ trách, nhận xét & duyệt nhật ký tuần, chấm điểm thực tập.
+
+4. Tài khoản QUẢN TRỊ VIÊN NHÀ TRƯỜNG (Admin):
+   - Email: admin@qnu.edu.vn
+   - Mật khẩu: 123456
+   - Chức năng: Thống kê tổng quan, quản lý & khóa tài khoản, duyệt tin tuyển dụng của doanh nghiệp, mở đợt thực tập và phân công GVHD cho sinh viên.
+
+================================================================================
+(Tại trang Đăng nhập có sẵn 4 nút bấm tiện lợi để đăng nhập nhanh từng vai trò chỉ bằng 1 cú nhấp chuột!)
+================================================================================

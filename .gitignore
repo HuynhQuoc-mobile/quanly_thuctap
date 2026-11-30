@@ -1,0 +1,25 @@
+# VS Code & IDE settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment and sensitive data
+.env
+
+# Uploads (Keep folder structure, ignore user-uploaded test files)
+uploads/*
+!uploads/.gitkeep
+uploads/cvs/*
+!uploads/cvs/.gitkeep
+uploads/diaries/*
+!uploads/diaries/.gitkeep
+uploads/reports/*
+!uploads/reports/.gitkeep
+uploads/confirmations/*
+!uploads/confirmations/.gitkeep
