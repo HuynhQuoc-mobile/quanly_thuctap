@@ -1,5 +1,6 @@
 <?php
-// lecturer/dashboard.php - Bảng điều khiển giảng viên hướng dẫn (FR-22)
+// Author: Nguyen Dai Nhat - MSSV: 4751050218
+// Module: Giang vien huong dan (Wireframe 4.21 - 4.24)
 require_once __DIR__ . '/../config/database.php';
 require_role('lecturer');
 
