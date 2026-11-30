@@ -1,5 +1,5 @@
 <?php
-// student/dashboard.php - Bảng điều khiển sinh viên (FR-17, Hình 1.6)
+// Phân hệ Sinh viên & Giảng viên - Thực hiện: Nguyễn Đại Nhật (MSSV: 4751050218)
 require_once __DIR__ . '/../config/database.php';
 require_role('student');
 
