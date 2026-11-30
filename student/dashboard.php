@@ -1,5 +1,5 @@
 <?php
-// Phân hệ Sinh viên & Giảng viên - Thực hiện: Nguyễn Đại Nhật (MSSV: 4751050218)
+// Phân hệ Sinh viên & Giảng viên - Thực hiện: Nguyễn Đại Nhật (MSSV:4751050218)
 require_once __DIR__ . '/../config/database.php';
 require_role('student');
 
