@@ -1,5 +1,5 @@
 <?php
-// company/applicants.php - Quản lý hồ sơ ứng viên & Lên lịch phỏng vấn (FR-11, FR-12, FR-13)
+// Phu trach module: Nguyen Thanh Tan - MSSV: 4751050276 (Wireframe 4.15 - 4.20)
 require_once __DIR__ . '/../config/database.php';
 require_role('company');
 
