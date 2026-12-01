@@ -1,5 +1,5 @@
 <?php
-// admin/dashboard.php - Bảng điều khiển quản trị viên nhà trường (FR-27 đến FR-33)
+// Phu trach module: Nguyen Thanh Tan - MSSV: 4751050276 (Wireframe 4.26 - 4.29)
 require_once __DIR__ . '/../config/database.php';
 require_role('admin');
 
