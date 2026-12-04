@@ -202,3 +202,5 @@ require_once __DIR__ . '/../includes/header.php';
 
 <?php require_once __DIR__ . '/../includes/footer.php'; ?>
 
+
+<?php // Ki?m tra ràng bu?c d? li?u d?u vào phân h? sinh viên ?>
