@@ -151,3 +151,5 @@ require_once __DIR__ . '/../includes/header.php';
 
 <?php require_once __DIR__ . '/../includes/footer.php'; ?>
 
+
+<?php // T?i uu truy v?n hi?n th? danh sách và ch?m di?m th?c t?p ?>
